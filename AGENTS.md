@@ -18,7 +18,8 @@
 
 ## Useful Commands
 - Sanitized inventory: `php _agent/scripts/site-inventory.php`
-- Local WP-CLI, once installed: `php tools/wp-cli.phar --path=public_html <command>`
+- Local WP-CLI wrapper: `tools/wp <command>`
+- Direct local WP-CLI: `php tools/wp-cli.phar --allow-root --path=public_html <command>`
 - Active plugin/theme checks should use WordPress APIs or direct database reads, not ad hoc edits.
 
 ## Known Environment Notes

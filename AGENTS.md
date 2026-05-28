@@ -25,5 +25,6 @@
 ## Known Environment Notes
 - PHP CLI ionCube was repaired on 2026-05-28 by installing the official loader bundle and pointing `/usr/local/php/php.d/ioncube.ini` at `/usr/local/ioncube/ioncube_loader_lin_8.3.so`.
 - The CWP PHP 8.3 ionCube module script currently points at the PHP 8.2 loader, so rerunning that CWP script may reintroduce the mismatch.
-- `/opt/alt/php-fpm83/usr/bin/php` emits a separate Snuffleupagus module API mismatch warning; that is not ionCube-related.
+- The PHP 8.3 Snuffleupagus warning was repaired on 2026-05-28 by disabling the incompatible `extension=snuffleupagus.so` line in `/opt/alt/php-fpm83/usr/php/php.d/snuffleupagus.ini`.
+- Re-enable Snuffleupagus only after installing a module compiled for PHP API `20230831`.
 - WP-CLI was not available globally at baseline; a local `tools/wp-cli.phar` may be used for agent operations.

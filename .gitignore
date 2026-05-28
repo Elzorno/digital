@@ -1,0 +1,17 @@
+# Keep this repository focused on agent-control files.
+/*
+
+!/.gitignore
+!/AGENTS.md
+!/wp-cli.yml
+!/_agent/
+!/_agent/**
+!/tools/
+!/tools/wp
+
+# Generated agent outputs.
+/_agent/*.json
+/_agent/*.log
+
+# Local binary downloaded in-place; reinstall if needed.
+/tools/wp-cli.phar

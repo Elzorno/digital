@@ -23,5 +23,7 @@
 - Active plugin/theme checks should use WordPress APIs or direct database reads, not ad hoc edits.
 
 ## Known Environment Notes
-- PHP CLI reports an ionCube loader API mismatch before output. This is a server configuration warning, not caused by the repository files.
+- PHP CLI ionCube was repaired on 2026-05-28 by installing the official loader bundle and pointing `/usr/local/php/php.d/ioncube.ini` at `/usr/local/ioncube/ioncube_loader_lin_8.3.so`.
+- The CWP PHP 8.3 ionCube module script currently points at the PHP 8.2 loader, so rerunning that CWP script may reintroduce the mismatch.
+- `/opt/alt/php-fpm83/usr/bin/php` emits a separate Snuffleupagus module API mismatch warning; that is not ionCube-related.
 - WP-CLI was not available globally at baseline; a local `tools/wp-cli.phar` may be used for agent operations.

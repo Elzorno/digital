@@ -8,6 +8,14 @@
 !/_agent/**
 !/tools/
 !/tools/wp
+!/public_html/
+/public_html/*
+!/public_html/wp-content/
+/public_html/wp-content/*
+!/public_html/wp-content/themes/
+/public_html/wp-content/themes/*
+!/public_html/wp-content/themes/digital-judo-cyber/
+!/public_html/wp-content/themes/digital-judo-cyber/**
 
 # Generated agent outputs.
 /_agent/*.json

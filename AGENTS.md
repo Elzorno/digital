@@ -20,6 +20,8 @@
 - Sanitized inventory: `php _agent/scripts/site-inventory.php`
 - Local WP-CLI wrapper: `tools/wp <command>`
 - Direct local WP-CLI: `php tools/wp-cli.phar --allow-root --path=public_html <command>`
+- Active custom theme: `public_html/wp-content/themes/digital-judo-cyber`
+- SpeedyCache WP-CLI purge errored during the 2026-05-28 theme work, so generated cache files under `public_html/wp-content/cache/speedycache` were cleared directly.
 - Active plugin/theme checks should use WordPress APIs or direct database reads, not ad hoc edits.
 
 ## Known Environment Notes
